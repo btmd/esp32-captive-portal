@@ -1,0 +1,8 @@
+{
+  "name": "CaptivePortal",
+  "version": "1.0.0",
+  "description": "Captive Portal für ESP32",
+  "frameworks": "arduino",
+  "platforms": "espressif32",
+  "dependencies": {}
+}
